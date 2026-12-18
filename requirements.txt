@@ -1,0 +1,5 @@
+streamlit==1.41.1
+pandas==2.2.3
+transformers==4.48.3
+safetensors==0.5.2
+sentencepiece==0.2.0
